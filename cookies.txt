@@ -1,0 +1,6 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+healthysoyfoods.wixsite.com	TRUE	/	FALSE	1999999999	XSRF-TOKEN	1759530038|4woe5WUFzUr5
+healthysoyfoods.wixsite.com	TRUE	/	FALSE	1999999999	SameSite	None
+healthysoyfoods.wixsite.com	TRUE	/	FALSE	1999999999	ssr-caching	cache#desc=miss#varnish=miss#dc#desc=uw2-pub-1_g
+
